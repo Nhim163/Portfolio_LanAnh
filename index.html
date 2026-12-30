@@ -101,6 +101,9 @@ h1{font-size:clamp(44px,5.7vw,78px);line-height:1.16;text-wrap:balance;font-weig
 .life li>svg{position:absolute;left:0;top:4px;width:18px;fill:var(--gold2)}
 .when{color:var(--soft);font-size:16px}
 .life h3+p{color:var(--soft)}
+.cv svg,.getcv svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.btn.cv{gap:10px}
+.getcv{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:20px;color:var(--plum);font-weight:500;text-underline-offset:5px}
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
 .tools li{background:var(--lilac);border-radius:99px;padding:8px 18px;font-size:16px}
 
@@ -153,24 +156,26 @@ details[open]::details-content{height:auto;opacity:1}
 .do summary{display:flex;align-items:center;gap:18px;padding:17px 26px;border-radius:30px;min-height:64px}
 .do details:not([open]) summary:hover .plus{transform:rotate(90deg)}
 .do summary span:first-child{flex:1;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 16px;justify-content:space-between}
-.do small{font-size:16px;color:var(--soft);transition:color .5s var(--ease)}
+.do small{text-wrap:balance;font-size:16px;color:var(--soft);transition:color .5s var(--ease)}
 .do [open] small{color:#e2c4e7}
 .do details>div{padding:0 26px 24px}
 .do li{position:relative;padding:3px 0 3px 26px}
 .do li svg{position:absolute;left:0;top:11px;width:13px;fill:var(--gold)}
-.do p{margin-top:10px;color:#e2c4e7;font-size:16px}
+.do a{margin-top:8px;display:inline-flex;align-items:center;min-height:44px;color:var(--gold);text-underline-offset:5px}
 .with{margin-top:clamp(64px,8vw,104px);text-align:center}
 .logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:26px clamp(30px,4.6vw,66px);margin-top:30px}
 .logos img{max-height:58px;max-width:150px;width:auto}
 .logos .sq{max-height:78px}
-.logos span{display:block;max-width:170px;line-height:1.4;font-weight:500;font-size:16px}
 
 /* con người */
 .me{background:var(--lilac);z-index:1;margin-bottom:-2px;padding-block:clamp(100px,12vw,180px) clamp(110px,14vw,200px)}
 .me .in{display:grid;grid-template-columns:4fr 7fr;gap:clamp(32px,6vw,88px);align-items:center;max-width:1000px}
 .me .shape{aspect-ratio:1;border-radius:50%}
 .me .shape img{object-position:50% 14%}
-.motto{margin-top:18px;max-width:34em;color:var(--soft)}
+.vow{margin-top:14px;display:grid;gap:10px;max-width:34em}
+.vow li{position:relative;padding-left:28px}
+.vow svg{position:absolute;left:0;top:8px;width:14px;fill:var(--gold2)}
+.motto{text-wrap:balance;margin-top:18px;max-width:34em;color:var(--soft)}
 
 /* liên hệ */
 .end .say{padding-block:150px 90px}
@@ -286,7 +291,7 @@ footer .copy{flex-basis:100%;font-size:14px;color:#cfa6d6}
   <h1>Phạm Trịnh Lan&nbsp;Anh</h1>
   <p class="nick" data-en="Nickname: Amily">Biệt danh: Amily</p>
   <p class="role" data-en="I work in media: video editing, filming, content, MC">Làm media: dựng video, quay chụp, nội dung, MC</p>
-  <p class="q" data-en="A small girl full of ideas and energy, eager to learn, always turning what she imagines into work with a mark of its own.">Một cô gái nhỏ với thật nhiều ý tưởng, năng lượng, ham học hỏi, luôn muốn biến những điều mình nghĩ thành sản phẩm mang dấu ấn riêng.</p>
+  <p class="q" data-en="A young woman full of ideas and energy, eager to learn, always turning what she imagines into work with her own mark on it.">Một cô gái nhỏ với thật nhiều ý tưởng, năng lượng, ham học hỏi, luôn muốn biến những điều mình nghĩ thành sản phẩm mang dấu ấn riêng.</p>
   <div class="act">
    <a class="btn gold" href="https://zalo.me/0339769716" target="_blank" rel="noopener" data-en="Message me on Zalo">Nhắn Zalo</a>
    <a class="btn ghost" href="#du-an" data-en="See projects">Xem dự án</a>
@@ -317,9 +322,13 @@ footer .copy{flex-basis:100%;font-size:14px;color:#cfa6d6}
    <h2 class="rise" data-en="Experience">Kinh nghiệm</h2>
    <ul class="life">
     <li class="rise"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg>
+     <p class="when" data-en="2025 to present">2025 đến nay</p>
+     <h3 data-en="Video editing for Bling Kim aesthetic clinic and TikTok channels">Dựng video cho Thẩm mỹ Bling Kim và các kênh TikTok</h3>
+     <p data-en="From taking the brief to editing, revising on feedback and handing over.">Làm từ lúc nhận brief, dựng, sửa theo góp ý đến khi bàn giao.</p></li>
+    <li class="rise"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg>
      <p class="when" data-en="10/2024 to present">10/2024 đến nay</p>
      <h3 data-en="Collaborator, T&amp;A Media Club">Cộng tác viên, CLB Media T&amp;A</h3>
-     <p data-en="Filming, editing, photography, content, hosting and event coordination.">Quay dựng, chụp ảnh, làm nội dung, dẫn chương trình và điều phối sự kiện.</p></li>
+     <p data-en="Film, shoot, edit, write content, host, and help coordinate the club’s events.">Quay, chụp, dựng video, viết nội dung, dẫn chương trình và phối hợp điều phối sự kiện của CLB.</p></li>
     <li class="rise"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg>
      <p class="when" data-en="2024 to present">2024 đến nay</p>
      <h3 data-en="Lac Hong University">Đại học Lạc Hồng</h3>
@@ -328,10 +337,11 @@ footer .copy{flex-basis:100%;font-size:14px;color:#cfa6d6}
       <div>
        <p data-en="Communication skills training, Lac Hong University">Bồi dưỡng kỹ năng truyền thông, Đại học Lạc Hồng</p>
        <p data-en="Journalism with Tuoi Tre newspaper">Làm báo cùng Tuổi Trẻ</p>
-       <p>EPICS, ASU &amp; Dow Vietnam STEM</p>
+       <p data-en="EPICS, engineering projects in community service, ASU &amp; Dow Vietnam STEM">EPICS, dự án kỹ thuật phục vụ cộng đồng, ASU &amp; Dow Vietnam STEM</p>
       </div></details></li>
    </ul>
-   <ul class="tools rise" aria-label="Công cụ sử dụng" data-en-label="Tools"><li>CapCut</li><li>Canva</li><li>Photoshop</li></ul>
+   <ul class="tools rise" aria-label="Công cụ sử dụng" data-en-label="Tools"><li data-en="CapCut: video editing">CapCut: dựng video</li><li data-en="Canva: design">Canva: thiết kế</li><li data-en="Photoshop: photo editing">Photoshop: chỉnh ảnh</li></ul>
+   <a class="getcv rise" href="CV-Pham-Trinh-Lan-Anh.pdf" download><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3V13M5.5 9L10 13.5L14.5 9M4 17H16"/></svg><span data-en="Download CV (PDF, in Vietnamese)">Tải CV đầy đủ (PDF)</span></a>
   </div>
  </div>
 </section>
@@ -341,19 +351,19 @@ footer .copy{flex-basis:100%;font-size:14px;color:#cfa6d6}
  <div class="in works">
   <div class="col">
    <h2 class="rise" data-en="Selected projects">Dự án tiêu biểu</h2>
-   <article class="rise">
+   <article class="rise" id="da-khong-sao-dau">
     <a class="shot" href="https://www.facebook.com/share/v/1AJasRwcxj/" target="_blank" rel="noopener"><img src="anh/atgt-1400.webp" srcset="anh/atgt-760.webp 760w,anh/atgt-1400.webp 1400w" sizes="(max-width:760px) 92vw,560px" width="1400" height="1050" loading="lazy" alt="Bốn người trên sân lễ trao giải, cầm bằng khen và hoa" data-en-alt="Four people at the award ceremony holding a certificate and flowers"><span><svg viewBox="0 0 20 22" aria-hidden="true"><use href="#tri"/></svg><b style="font-weight:500" data-en="Watch the video">Xem video</b></span></a>
     <p class="tag" data-en="First Prize, provincial level">Giải Nhất cấp tỉnh</p>
     <h3 data-en="“Không sao đâu”, road safety video 2026">“Không sao đâu”, clip an toàn giao thông 2026</h3>
     <details class="more"><summary><span data-en="What I did">Tôi đã làm gì</span><span class="plus"></span></summary>
      <dl>
-      <div><dt data-en="The challenge">Bài toán</dt><dd data-en="Get across what awareness and responsibility on the road mean.">Truyền tải thông điệp về ý thức và trách nhiệm khi tham gia giao thông.</dd></div>
-      <div><dt data-en="My part">Phần tôi làm</dt><dd data-en="Idea, script, organising production, and finishing the video with the team.">Lên ý tưởng, xây dựng kịch bản, tổ chức sản xuất và cùng đội hoàn thiện video.</dd></div>
+      <div><dt data-en="The challenge">Bài toán</dt><dd data-en="Make a contest video about awareness and responsibility on the road.">Làm một clip dự thi nói về ý thức và trách nhiệm khi đi đường.</dd></div>
+      <div><dt data-en="My part">Phần tôi làm</dt><dd data-en="Came up with the idea, wrote the script, organised production and finished the video with the team.">Lên ý tưởng, viết kịch bản, tổ chức sản xuất và cùng đội hoàn thiện clip.</dd></div>
      </dl>
      <a href="https://www.facebook.com/share/p/1FPZWRdyy1/" target="_blank" rel="noopener" data-en="Award announcement">Xem tin trao giải</a>
     </details>
    </article>
-   <article class="rise">
+   <article class="rise" id="da-countdown">
     <a class="shot" href="https://www.facebook.com/share/p/1MUEqND2Qd/" target="_blank" rel="noopener"><img src="anh/countdown-1400.webp" srcset="anh/countdown-760.webp 760w,anh/countdown-1400.webp 1400w" sizes="(max-width:760px) 104vw,640px" width="1400" height="935" loading="lazy" style="object-position:46% 50%" alt="Bóng người quay phim đứng sau máy quay, trước sân khấu Countdown Trấn Biên sáng đèn xanh" data-en-alt="Silhouette of a camera operator in front of the blue-lit Tran Bien countdown stage"><span data-en="Read the post">Xem bài viết</span></a>
     <p class="tag" data-en="Livestream camera">Quay livestream sự kiện</p>
     <h3 data-en="Countdown 2026, Tran Bien and Long Khanh">Countdown Trấn Biên và Long Khánh 2026</h3>
@@ -361,7 +371,7 @@ footer .copy{flex-basis:100%;font-size:14px;color:#cfa6d6}
      <dl>
       <div><dt data-en="The challenge">Bài toán</dt><dd data-en="New livestream equipment, and a picture that had to stay stable live.">Thiết bị livestream mới, hình ảnh phải ổn định trong sự kiện trực tiếp.</dd></div>
       <div><dt data-en="My part">Phần tôi làm</dt><dd data-en="Learned the camera in just over 3 days, fixed a colour cast in the white balance, and chose the angles for stage, crowd and fireworks.">Dành hơn 3 ngày học vận hành máy, tự xử lý lỗi cân bằng trắng bị ám xanh, chọn góc quay sân khấu, khán giả và pháo hoa.</dd></div>
-      <div><dt data-en="Result">Kết quả</dt><dd data-en="Livestream completed with good picture quality and plenty of usable footage.">Hoàn thành livestream, đảm bảo chất lượng hình ảnh và thu được nhiều cảnh quay đẹp.</dd></div>
+      <div><dt data-en="Result">Kết quả</dt><dd data-en="Livestream completed, with plenty of good footage kept from the night.">Hoàn thành buổi livestream và giữ lại được nhiều cảnh quay đẹp.</dd></div>
      </dl>
     </details>
    </article>
@@ -374,18 +384,18 @@ footer .copy{flex-basis:100%;font-size:14px;color:#cfa6d6}
     <details class="more"><summary><span data-en="What I did">Tôi đã làm gì</span><span class="plus"></span></summary>
      <dl>
       <div><dt data-en="The challenge">Bài toán</dt><dd data-en="A digital solution for managing and running Youth Union activities.">Giải pháp chuyển đổi số cho việc quản lý và tổ chức hoạt động Đoàn.</dd></div>
-      <div><dt data-en="My part">Phần tôi làm</dt><dd data-en="Helped develop the idea, wrote the solution content, designed the slides and prepared the pitch.">Cùng phát triển ý tưởng, xây dựng nội dung giải pháp, thiết kế slide và chuẩn bị phần trình bày.</dd></div>
+      <div><dt data-en="My part">Phần tôi làm</dt><dd data-en="Developed the idea with the team, wrote the solution content, designed the slides and prepared the pitch.">Cùng đội phát triển ý tưởng, viết nội dung giải pháp, thiết kế slide và chuẩn bị phần trình bày.</dd></div>
      </dl>
     </details>
    </article>
-   <article class="rise">
+   <article class="rise" id="da-blingkim">
     <a class="shot" href="https://www.tiktok.com/@thammyblingkim" target="_blank" rel="noopener"><img src="anh/blingkim-1400.webp" width="1400" height="1050" loading="lazy" alt="Logo Bling Kim và ba ảnh bìa video trên kênh TikTok của thương hiệu" data-en-alt="Bling Kim logo with three video covers from the brand’s TikTok channel"><span data-en="Open TikTok">Xem kênh TikTok</span></a>
     <p class="tag" data-en="Video editing, 2025 to present">Dựng video, 2025 đến nay</p>
     <h3 data-en="Bling Kim aesthetic clinic">Thẩm mỹ Bling Kim</h3>
     <details class="more"><summary><span data-en="What I did">Tôi đã làm gì</span><span class="plus"></span></summary>
      <dl>
-      <div><dt data-en="The challenge">Bài toán</dt><dd data-en="Videos that draw viewers in and stay true to the brand’s identity.">Video phải thu hút người xem và đồng nhất với nhận diện thương hiệu.</dd></div>
-      <div><dt data-en="My part">Phần tôi làm</dt><dd data-en="Take the brief, cut footage, handle colour, sound, effects and pacing, and adapt each video to TikTok.">Nhận brief, cắt ghép, chỉnh màu, âm thanh, hiệu ứng, nhịp dựng và tối ưu cho TikTok.</dd></div>
+      <div><dt data-en="The challenge">Bài toán</dt><dd data-en="Hold the attention of TikTok viewers while keeping the clinic’s brand identity.">Giữ được người xem TikTok mà vẫn đúng hình ảnh của một thương hiệu thẩm mỹ.</dd></div>
+      <div><dt data-en="My part">Phần tôi làm</dt><dd data-en="Take the brief, cut the footage, then set colour, sound, effects and pacing to suit TikTok.">Nhận brief, cắt ghép cảnh quay, chỉnh màu, âm thanh, hiệu ứng và nhịp dựng cho hợp TikTok.</dd></div>
      </dl>
     </details>
    </article>
@@ -402,30 +412,30 @@ footer .copy{flex-basis:100%;font-size:14px;color:#cfa6d6}
    <div>
     <h2 class="rise" data-en="What I do">Tôi làm được</h2>
     <div class="do">
-     <details class="rise" name="viec"><summary><span><h3 data-en="Video editing">Dựng video</h3><small data-en="TikTok, brand videos">TikTok, video thương hiệu</small></span><span class="plus"></span></summary>
+     <details class="rise" name="viec"><summary><span><h3 data-en="Video editing">Dựng video</h3><small data-en="Over 100 videos for TikTok and Facebook">Hơn 100 video cho TikTok, Facebook</small></span><span class="plus"></span></summary>
       <div><ul>
-       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Clear cuts with sensible pacing">Biên tập rõ ràng, nhịp dựng hợp lý</span></li>
-       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Pictures and colours that match the brand">Hình ảnh, màu sắc đúng nhận diện thương hiệu</span></li>
-       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Fitting sound, effects and subtitles">Âm thanh, hiệu ứng và phụ đề phù hợp</span></li>
-      </ul><p data-en="Done for Bling Kim and TikTok channels, 2025 to present.">Đã làm cho Bling Kim và các kênh TikTok, 2025 đến nay.</p></div></details>
-     <details class="rise" name="viec"><summary><span><h3 data-en="Filming, photography">Quay, chụp</h3><small data-en="Events, products, livestreams">Sự kiện, sản phẩm, livestream</small></span><span class="plus"></span></summary>
+       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Cutting, colour, sound, effects and subtitles in CapCut">Cắt ghép, chỉnh màu, làm âm thanh, hiệu ứng và phụ đề trên CapCut</span></li>
+       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Colours and visuals follow the brand identity, so the whole channel looks like one brand">Giữ màu và hình theo bộ nhận diện, để cả kênh nhìn ra một thương hiệu</span></li>
+       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="You see a draft first, and I revise it on your feedback before handing over">Gửi bản nháp trước, sửa theo góp ý rồi mới bàn giao</span></li>
+      </ul><a href="#da-blingkim" data-en="See the Bling Kim project">Xem dự án Bling Kim</a></div></details>
+     <details class="rise" name="viec"><summary><span><h3 data-en="Filming, photography">Quay, chụp</h3><small data-en="Livestream camera at Countdown 2026">Quay livestream Countdown 2026</small></span><span class="plus"></span></summary>
       <div><ul>
-       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="High-quality photos and videos that follow the brief">Ảnh, video chất lượng cao, đúng brief</span></li>
-       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Help with angles, framing and basic lighting">Hỗ trợ góc máy, bố cục và ánh sáng cơ bản</span></li>
-       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Original files on request">Bàn giao file gốc theo yêu cầu</span></li>
-      </ul><p data-en="Done for the Media Club, events and communication programmes.">Đã làm cho CLB Media, sự kiện và chương trình truyền thông.</p></div></details>
-     <details class="rise" name="viec"><summary><span><h3 data-en="Content creation">Sáng tạo nội dung</h3><small data-en="Ideas, scripts, briefs">Ý tưởng, kịch bản, brief</small></span><span class="plus"></span></summary>
+       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Events and products shot to the brief, with original files on request">Quay, chụp sự kiện và sản phẩm theo brief, giao cả file gốc khi cần</span></li>
+       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Camera angles, framing and basic lighting setup">Setup góc máy, bố cục và ánh sáng cơ bản</span></li>
+       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Livestream camera operation, including fixing colour casts myself">Vận hành camera livestream, tự xử lý được lỗi ám màu</span></li>
+      </ul><a href="#da-countdown" data-en="See the Countdown project">Xem dự án Countdown</a></div></details>
+     <details class="rise" name="viec"><summary><span><h3 data-en="Content creation">Sáng tạo nội dung</h3><small data-en="Scripted a video that won a provincial First Prize">Kịch bản clip Giải Nhất cấp tỉnh</small></span><span class="plus"></span></summary>
       <div><ul>
-       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Scripts for short TikTok videos and Reels">Viết kịch bản video ngắn TikTok, Reels</span></li>
-       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Content briefs and visual direction">Xây dựng brief và định hướng hình ảnh</span></li>
-       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Content adapted to each platform">Tối ưu nội dung theo nền tảng</span></li>
-      </ul><p data-en="Done for the Media Club, personal brands and businesses.">Đã làm cho CLB Media, thương hiệu cá nhân và doanh nghiệp.</p></div></details>
-     <details class="rise" name="viec"><summary><span><h3>Host, MC</h3><small data-en="Events, livestreams">Sự kiện, livestream</small></span><span class="plus"></span></summary>
+       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="I study the industry, the audience and the channel’s goal before pitching ideas">Tìm hiểu ngành hàng, người xem và mục tiêu của kênh trước khi lên ý tưởng</span></li>
+       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="A brief and a script for each TikTok video or Reel">Viết brief và kịch bản riêng cho từng video TikTok, Reels</span></li>
+       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="I follow through to filming and editing, not just the script">Theo luôn khâu quay và dựng, không dừng ở kịch bản</span></li>
+      </ul><a href="#da-khong-sao-dau" data-en="See the “Không sao đâu” video">Xem clip “Không sao đâu”</a></div></details>
+     <details class="rise" name="viec"><summary><span><h3>Host, MC</h3><small data-en="Hosting events and livestreams">Dẫn sự kiện và livestream</small></span><span class="plus"></span></summary>
       <div><ul>
-       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Write the lines and the script">Xây dựng lời dẫn, kịch bản MC</span></li>
-       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Engage the audience and link the parts of the show">Tương tác khán giả, kết nối các phần chương trình</span></li>
-       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Help coordinate and set the mood">Hỗ trợ điều phối, tạo không khí</span></li>
-      </ul><p data-en="Done for the Media Club’s events and activities.">Đã làm cho các sự kiện, hoạt động của CLB Media.</p></div></details>
+       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="I write my own lines and MC script">Tự viết lời dẫn và kịch bản MC</span></li>
+       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="I link the parts of the show and talk with the audience to keep the energy up">Nối các phần chương trình, trò chuyện với khán giả để giữ không khí</span></li>
+       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="I help coordinate T&amp;A Media Club events as well as host them">Hỗ trợ điều phối sự kiện của CLB Media T&amp;A, không chỉ đứng dẫn</span></li>
+      </ul></div></details>
     </div>
    </div>
   </div>
@@ -440,7 +450,7 @@ footer .copy{flex-basis:100%;font-size:14px;color:#cfa6d6}
     <li><img class="sq" src="anh/l-la.webp" width="181" height="170" loading="lazy" alt="Lá Farm"></li>
     <li><img class="sq" src="anh/l-adambox.webp" width="308" height="170" loading="lazy" alt="Adam Box"></li>
     <li><img class="sq" src="anh/l-moc.webp" width="360" height="170" loading="lazy" alt="Mộc Chay"></li>
-    <li><span data-en="Lac Hong Foreign Language and IT Centre">Trung tâm Ngoại ngữ Tin học Lạc Hồng</span></li>
+    <li><img class="sq" src="anh/l-ngoaingu.webp" width="520" height="234" loading="lazy" alt="Trung tâm Ngoại ngữ Tin học Lạc Hồng" data-en-alt="Lac Hong Foreign Language and IT Centre"></li>
    </ul>
   </div>
  </div>
@@ -452,7 +462,12 @@ footer .copy{flex-basis:100%;font-size:14px;color:#cfa6d6}
   <div class="shape rise"><img src="anh/chan-dung-2-900.webp" width="900" height="1200" loading="lazy" alt="Chân dung Lan Anh mặc áo sơ mi trắng" data-en-alt="Portrait of Lan Anh in a white shirt"></div>
   <div>
    <h2 class="rise" data-en="Good for me, good for others, good for all beings.">Lợi mình, lợi người, lợi chúng sinh.</h2>
-   <p class="motto rise" data-en="That is the principle I work by: honest, responsible and always learning on my own initiative.">Đó là nguyên tắc tôi giữ khi làm việc: trung thực, có trách nhiệm và chủ động học hỏi.</p>
+   <p class="motto rise" data-en="That is the principle I work by. In practice:">Đó là nguyên tắc tôi giữ khi làm việc. Cụ thể:</p>
+   <ul class="vow rise">
+    <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Honest: no empty promises about views, no false information to chase them.">Trung thực: không hứa suông về lượt xem, không câu view bằng thông tin sai.</span></li>
+    <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Responsible: I hand over only after revising on your feedback.">Có trách nhiệm: sửa theo góp ý xong mới bàn giao.</span></li>
+    <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star"/></svg><span data-en="Quick to learn: I study unfamiliar equipment beforehand, as I did for Countdown 2026.">Chủ động học: gặp máy lạ thì tự học trước, như ở Countdown 2026.</span></li>
+   </ul>
   </div>
  </div>
 </section>
@@ -460,13 +475,12 @@ footer .copy{flex-basis:100%;font-size:14px;color:#cfa6d6}
 <section class="hero end dark" id="lien-he">
  <svg class="curve t" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0-1H1440V20C1040 134 420 124 0 30Z" fill="#f6effa"/></svg>
  <div class="say">
-  <h2 class="rise" data-en="Let’s make something together">Cùng làm một điều gì đó nhé</h2>
+  <h2 class="rise" data-en="Need someone for media work? Message me.">Cần người làm media? Nhắn tôi nhé.</h2>
   <a class="phone rise" href="tel:0339769716">0339 769 716</a>
-  <div class="act rise"><a class="btn gold" href="https://zalo.me/0339769716" target="_blank" rel="noopener" data-en="Message me on Zalo">Nhắn Zalo</a><a class="btn ghost" href="tel:0339769716" data-en="Call me">Gọi điện</a></div>
+  <div class="act rise"><a class="btn gold" href="https://zalo.me/0339769716" target="_blank" rel="noopener" data-en="Message me on Zalo">Nhắn Zalo</a><a class="btn ghost cv" href="CV-Pham-Trinh-Lan-Anh.pdf" download><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3V13M5.5 9L10 13.5L14.5 9M4 17H16"/></svg><span data-en="Download CV">Tải CV</span></a></div>
   <ul class="info rise">
    <li><a href="mailto:ptla1603@gmail.com"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.8 7.5L12 13.2L20.2 7.5"/></svg></i><span><small>Email</small><b>ptla1603@gmail.com</b></span><svg class="to" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15L15 5M7 5H15V13"/></svg></a></li>
    <li><a href="https://www.facebook.com/amily.hedgehog19" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3.5H14.3C12 3.5 10.5 5 10.5 7.4V20.5M7.5 11.5H15"/></svg></i><span><small>Facebook</small><b>amily.hedgehog19</b></span><svg class="to" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15L15 5M7 5H15V13"/></svg></a></li>
-   <li><div><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.2V12L15.2 14"/></svg></i><span><small data-en="Available">Nhận liên lạc</small><b data-en="8:00 to 17:00, Vietnam time">8:00 đến 17:00</b></span></div></li>
   </ul>
  </div>
  <div class="arc">
